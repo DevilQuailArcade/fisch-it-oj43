@@ -1,4 +1,4 @@
-
+Experience fisch it like never before with fisch it no-ban Script, the #1 Script. Includes custom skins and auto-upgrade for unbeatable performance.
 
 
 
